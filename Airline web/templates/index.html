@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyWings Airline</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-plane"></i>
+            SkyWings
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#search">Flights</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Fly With Comfort & Safety</h1>
+
+            <p>
+                Experience luxury and convenience with SkyWings Airline.
+                Book flights to destinations around the world.
+            </p>
+
+            <a href="#search" class="btn">
+                Book Flight
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Search Section -->
+    <section id="search">
+
+        <h2>Search Flights</h2>
+
+        <div class="search-box">
+
+            <input type="text" placeholder="From" id="from">
+
+            <input type="text" placeholder="To" id="to">
+
+            <input type="date" id="date">
+
+            <select id="class">
+
+                <option>Economy</option>
+
+                <option>Business</option>
+
+                <option>First Class</option>
+
+            </select>
+
+            <button onclick="searchFlight()">
+                Search Flight
+            </button>
+
+            <p id="result"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Services -->
+    <section id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-ticket"></i>
+
+                <h3>Online Booking</h3>
+
+                <p>
+                    Book your flights quickly and securely.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-suitcase"></i>
+
+                <h3>Baggage Service</h3>
+
+                <p>
+                    Safe and reliable luggage handling.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>24/7 Support</h3>
+
+                <p>
+                    Customer support available anytime.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <h3>Premium Meals</h3>
+
+                <p>
+                    Enjoy delicious meals during travel.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Destinations -->
+    <section id="destinations">
+
+        <h2>Popular Destinations</h2>
+
+        <div class="destination-container">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=1000" alt="Dubai">
+
+                <h3>Dubai</h3>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1000" alt="London">
+
+                <h3>London</h3>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000" alt="Maldives">
+
+                <h3>Maldives</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+
+        <h2>Why Choose SkyWings?</h2>
+
+        <div class="why-container">
+
+            <div class="why-box">
+                <h3>Affordable Prices</h3>
+                <p>
+                    Best ticket prices with premium quality.
+                </p>
+            </div>
+
+            <div class="why-box">
+                <h3>Modern Aircraft</h3>
+                <p>
+                    Latest and safest aircraft fleet.
+                </p>
+            </div>
+
+            <div class="why-box">
+                <h3>Experienced Staff</h3>
+                <p>
+                    Professional pilots and crew members.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Statistics -->
+    <section class="stats">
+
+        <div class="stat-box">
+            <h1>120+</h1>
+            <p>Aircraft</p>
+        </div>
+
+        <div class="stat-box">
+            <h1>80+</h1>
+            <p>Countries</p>
+        </div>
+
+        <div class="stat-box">
+            <h1>20M+</h1>
+            <p>Passengers</p>
+        </div>
+
+        <div class="stat-box">
+            <h1>99%</h1>
+            <p>Safety</p>
+        </div>
+
+    </section>
+
+
+    <!-- Gallery -->
+    <section id="gallery">
+
+        <h2>Gallery</h2>
+
+        <div class="gallery-container">
+
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000">
+
+            <img src="https://images.unsplash.com/photo-1542296332-2e4473faf563?w=1000">
+
+            <img src="https://images.unsplash.com/photo-1504150558240-0b4fd8946624?w=1000">
+
+            <img src="https://images.unsplash.com/photo-1529074963764-98f45c47344b?w=1000">
+
+            <img src="https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?w=1000">
+
+            <img src="https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=1000">
+
+        </div>
+
+    </section>
+
+
+    <!-- Testimonials -->
+    <section class="testimonial">
+
+        <h2>What Our Customers Say</h2>
+
+        <div class="review-container">
+
+            <div class="review">
+
+                <h3>Ali Khan</h3>
+
+                <p>
+                    Excellent service and comfortable journey.
+                </p>
+
+            </div>
+
+            <div class="review">
+
+                <h3>Sarah Ahmed</h3>
+
+                <p>
+                    Very professional airline and friendly staff.
+                </p>
+
+            </div>
+
+            <div class="review">
+
+                <h3>John Smith</h3>
+
+                <p>
+                    One of the best airlines I have travelled with.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+
+            SkyWings Airline provides safe, comfortable,
+            and affordable travel experiences worldwide.
+            Our mission is to connect people and places
+            with world-class services.
+
+        </p>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-box">
+
+            <input type="text" placeholder="Name">
+
+            <input type="email" placeholder="Email">
+
+            <textarea placeholder="Message"></textarea>
+
+            <button>
+                Send Message
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+
+                <h3>SkyWings Airline</h3>
+
+                <p>
+                    Travel the world with comfort and safety.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a>
+                <a href="#">Flights</a>
+                <a href="#">Gallery</a>
+                <a href="#">Contact</a>
+
+            </div>
+
+            <div>
+
+                <h3>Follow Us</h3>
+
+                <i class="fa-brands fa-facebook"></i>
+
+                <i class="fa-brands fa-instagram"></i>
+
+                <i class="fa-brands fa-twitter"></i>
+
+                <i class="fa-brands fa-linkedin"></i>
+
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 SkyWings Airline. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+<script>
+
+    // Flight Search Function
+
+    function searchFlight() {
+
+        let from = document.getElementById("from").value;
+        let to = document.getElementById("to").value;
+        let date = document.getElementById("date").value;
+        let flightClass = document.getElementById("class").value;
+
+        let result = document.getElementById("result");
+
+        if (from === "" || to === "" || date === "") {
+
+            result.style.color = "red";
+            result.innerHTML = "Please fill all fields.";
+
+        } else {
+
+            result.style.color = "green";
+
+            result.innerHTML =
+                `Flight Available <br>
+        From: ${from}<br>
+        To: ${to}<br>
+        Date: ${date}<br>
+        Class: ${flightClass}`;
+
+        }
+
+    }
+
+
+    // Header Shadow on Scroll
+
+    window.addEventListener("scroll", () => {
+
+        const header = document.querySelector("header");
+
+        if (window.scrollY > 50) {
+
+            header.style.boxShadow = "0 5px 20px rgba(0,0,0,.15)";
+
+        } else {
+
+            header.style.boxShadow = "0 3px 10px rgba(0,0,0,.1)";
+        }
+
+    });
+
+
+    // Smooth Fade Animation
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("show");
+
+            }
+
+        });
+
+    });
+
+
+    const hiddenElements = document.querySelectorAll(
+        ".service-card, .card, .why-box, .review"
+    );
+
+    hiddenElements.forEach((el) => observer.observe(el));
+
+
+    // Contact Button
+
+    let contactButton = document.querySelector(".contact-box button");
+
+    contactButton.addEventListener("click", () => {
+
+        alert("Thank you! Your message has been sent successfully.");
+
+    });
+
+
+    // Gallery Hover Effect
+
+    let galleryImages = document.querySelectorAll(".gallery-container img");
+
+    galleryImages.forEach((img) => {
+
+        img.addEventListener("mouseover", () => {
+
+            img.style.transform = "scale(1.08)";
+
+        });
+
+        img.addEventListener("mouseout", () => {
+
+            img.style.transform = "scale(1)";
+
+        });
+
+    });
+</script>
+
+</html>
